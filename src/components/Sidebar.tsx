@@ -10,7 +10,7 @@ export default function Sidebar() {
   const skillCategories: SkillCategory[] = [
     {
       name: 'Languages',
-      skills: ['C/C++', 'Python', 'TypeScript', 'VHDL'],  // ← TypeScript added
+      skills: ['C/C++', 'Python', 'VHDL'],  
     },
     {
       name: 'Systems',
@@ -18,7 +18,7 @@ export default function Sidebar() {
     },
     {
       name: 'Applied Domains',
-      skills: ['Network programming', 'Data Acquisition', 'Controls', 'Time-series Observability Stack'],  // ← Controls & VHDL added
+      skills: ['Network programming', 'Data Acquisition', 'Controls', ],  // ← Controls & VHDL added
     },
   ];
   return (
