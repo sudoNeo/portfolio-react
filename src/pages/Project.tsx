@@ -2,6 +2,7 @@ import { Link, useParams } from 'react-router-dom';
 import Header from '../components/Header';
 import MermaidDiagram from '../components/MermaidDiagram';
 import ImageSlideshow from '../components/ImageSlideshow';
+import LazyImage from '../components/LazyImage';
 import { projects } from '../data/projects';
 
 export default function Project() {
@@ -33,10 +34,10 @@ export default function Project() {
               {/* Left column - Main hero image */}
               <div className="lg:col-span-1">
                 <h2 className="mb-3 text-xl font-semibold">Project Overview</h2>
-                <img 
+                <LazyImage 
                   src={Array.isArray(project.hero) ? project.hero[0] : project.hero} 
-                  alt={`${project.title} - Main Image`} 
-                  className="w-full rounded-2xl border border-slate-200 dark:border-slate-800"
+                  alt={`${project.title} - Main Image`}
+                  aspectRatio="auto"
                 />
               </div>
               
@@ -57,11 +58,11 @@ export default function Project() {
                 {Array.isArray(project.hero) && project.hero.length > 1 && (
                   <div className="grid grid-cols-2 gap-3">
                     {project.hero.slice(1).map((image, index) => (
-                      <img 
+                      <LazyImage 
                         key={index}
                         src={image} 
-                        alt={`${project.title} - Image ${index + 2}`} 
-                        className="w-full rounded-2xl border border-slate-200 dark:border-slate-800"
+                        alt={`${project.title} - Image ${index + 2}`}
+                        aspectRatio="video"
                       />
                     ))}
                   </div>
@@ -79,17 +80,17 @@ export default function Project() {
                   ) : (
                     <div className="grid grid-cols-1 gap-3">
                       {project.hero.map((image, index) => (
-                        <img 
+                        <LazyImage 
                           key={index}
                           src={image} 
-                          alt={`${project.title} - Image ${index + 1}`} 
-                          className={`rounded-2xl border border-slate-200 dark:border-slate-800 ${index === 0 ? 'w-full' : 'w-1/2 mx-auto'}`}
+                          alt={`${project.title} - Image ${index + 1}`}
+                          aspectRatio={index === 0 ? "auto" : "video"}
                         />
                       ))}
                     </div>
                   )
                 ) : (
-                  <img src={project.hero} alt={project.title} className="rounded-2xl border border-slate-200 dark:border-slate-800" />
+                  <LazyImage src={project.hero} alt={project.title} aspectRatio="auto" />
                 )}
               </div>
             )}

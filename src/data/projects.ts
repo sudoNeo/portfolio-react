@@ -10,6 +10,20 @@ export type Project = {
   sections?: { heading: string; body: string }[];
 };
 
+export type SmallProject = {
+  slug: string;
+  title: string;
+  description: string;
+  image: string;
+  repo?: string;
+};
+
+// Images are imported from src/assets for Vite bundling
+import networkImg from '../assets/projects/network.svg';
+import solarImg from '../assets/projects/solar.svg';
+import pyqtImg from '../assets/projects/pyqt.svg';
+import vlsiImg from '../assets/projects/vlsi.svg';
+
 export const projects: Project[] = [
   {
     slug: 'auto-valve',
@@ -105,5 +119,37 @@ flowchart TB
       { heading: 'Production Deployment', body: 'Delivered system processing 100+ GB/day of lock-in amplifier data with 99.9% uptime over 6 months, enabling researchers to increase experiment throughput by 10x while maintaining measurement precision, with deployment automated via systemd service management and real-time performance dashboards.' },
     ],
   }
+];
+
+
+export const smallProjects: SmallProject[] = [
+  {
+    slug: 'network-simulator',
+    title: 'Network Simulator',
+    description: 'A comprehensive network simulation tool for testing and prototyping distributed systems.',
+    image: networkImg,
+    repo: 'https://github.com/sudoNeo/network-simulator',
+  },
+  {
+    slug: 'solar-tracker',
+    title: 'Solar Panel Tracker',
+    description: 'IoT-based solar panel tracking system with real-time optimization algorithms.',
+    image: solarImg,
+    repo: 'https://github.com/sudoNeo/solar-tracker',
+  },
+  {
+    slug: 'pyqt-dashboard',
+    title: 'PyQt Analytics Dashboard',
+    description: 'Modern data visualization dashboard built with Python and Qt framework.',
+    image: pyqtImg,
+    repo: 'https://github.com/sudoNeo/pyqt-dashboard',
+  },
+  {
+    slug: 'vlsi-design',
+    title: 'VLSI Circuit Design',
+    description: 'Custom ASIC design and verification for high-performance computing applications.',
+    image: vlsiImg,
+    repo: 'https://github.com/sudoNeo/vlsi-design',
+  },
 ];
 
