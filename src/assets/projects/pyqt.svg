@@ -1,5 +1,17 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-  <rect x="3" y="3" width="18" height="18" rx="2" ry="2"/>
-  <circle cx="9" cy="9" r="2"/>
-  <path d="m21 15-3.086-3.086a2 2 0 0 0-2.828 0L6 21"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 225" fill="none">
+  <rect width="400" height="225" fill="#1e293b"/>
+  <rect x="80" y="45" width="240" height="135" rx="6" stroke="#475569" stroke-width="2" fill="#0f172a"/>
+  <rect x="80" y="45" width="240" height="24" fill="#334155" rx="6"/>
+  <circle cx="96" cy="57" r="5" fill="#ef4444"/>
+  <circle cx="112" cy="57" r="5" fill="#fbbf24"/>
+  <circle cx="128" cy="57" r="5" fill="#22c55e"/>
+  <rect x="100" y="85" width="80" height="80" rx="4" fill="#3b82f620" stroke="#3b82f6" stroke-width="1"/>
+  <rect x="200" y="95" width="100" height="8" rx="2" fill="#475569"/>
+  <rect x="200" y="115" width="100" height="8" rx="2" fill="#22c55e"/>
+  <rect x="200" y="135" width="60" height="8" rx="2" fill="#3b82f6"/>
+  <text x="250" y="101" fill="#94a3b8" font-family="monospace" font-size="8">Brightness</text>
+  <text x="250" y="121" fill="#94a3b8" font-family="monospace" font-size="8">Contrast</text>
+  <text x="230" y="141" fill="#94a3b8" font-family="monospace" font-size="8">Sat</text>
+  <text x="200" y="200" fill="#64748b" font-family="sans-serif" font-size="14" text-anchor="middle">Real-Time Image Adjustment</text>
 </svg>
+

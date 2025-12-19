@@ -1,5 +1,16 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-  <circle cx="12" cy="12" r="2"/>
-  <path d="m22 2-2 2h-2v2l-2 2v2h-2v2l-2 2v2h-2v2l-2 2v2h-2v2l-2 2"/>
-  <path d="m2 22 2-2h2v-2l2-2v-2h2v-2l2-2v-2h2v-2l2-2v-2h2v-2l2-2"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 225" fill="none">
+  <rect width="400" height="225" fill="#1e293b"/>
+  <circle cx="200" cy="112" r="55" stroke="#fbbf24" stroke-width="2" fill="none"/>
+  <circle cx="200" cy="112" r="50" fill="#fbbf2420"/>
+  <circle cx="175" cy="100" r="6" fill="#ea580c"/>
+  <circle cx="220" cy="125" r="8" fill="#ea580c"/>
+  <circle cx="195" cy="130" r="4" fill="#dc2626"/>
+  <circle cx="210" cy="95" r="5" fill="#ea580c"/>
+  <path d="M200 112 L280 112" stroke="#64748b" stroke-width="1" stroke-dasharray="4 2"/>
+  <path d="M200 112 L200 32" stroke="#64748b" stroke-width="1" stroke-dasharray="4 2"/>
+  <text x="285" y="116" fill="#94a3b8" font-family="monospace" font-size="10">axis</text>
+  <path d="M240 80 A60 60 0 0 1 260 112" stroke="#38bdf8" stroke-width="2" fill="none"/>
+  <polygon points="256,108 264,112 256,116" fill="#38bdf8"/>
+  <text x="200" y="195" fill="#64748b" font-family="sans-serif" font-size="14" text-anchor="middle">3D Rotation Analysis</text>
 </svg>
+
