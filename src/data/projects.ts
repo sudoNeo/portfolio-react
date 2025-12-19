@@ -10,6 +10,20 @@ export type Project = {
   sections?: { heading: string; body: string }[];
 };
 
+export type SmallProject = {
+  slug: string;
+  title: string;
+  description: string;
+  image: string;
+  repo?: string;
+};
+
+// Images are imported from src/assets for Vite bundling
+import networkImg from '../assets/projects/network.svg';
+import solarImg from '../assets/projects/solar.svg';
+import pyqtImg from '../assets/projects/pyqt.svg';
+import vlsiImg from '../assets/projects/vlsi.svg';
+
 export const projects: Project[] = [
   {
     slug: 'auto-valve',
@@ -96,7 +110,7 @@ flowchart TB
     description: 'Transformed single-threaded 1 kHz data logger into distributed 1 MHz streaming platform, enabling faster experiments while eliminating data loss for critical scientific measurements through kernel-level network stack optimization. Scaled data acquisition from 1 kHz to 1.25 MHz (1000x improvement) by architecting multi-process UDP streaming pipeline with zero-copy packet processing. Reduced packet loss from 15% to <0.1% through auto-throttling that analyzes network/CPU bottlenecks in real-time and adjusts streaming rates. Built process-per-instrument architecture supporting concurrent devices. Achieved 160 Mbps sustained throughput by optimizing socket buffers and implementing lock-free queues. Diagnosed OS-level softirq bottlenecks causing periodic packet loss; implemented CPU isolation, Transmit Packet Steering for dedicated NIC queues, and Receive Flow Steering to eliminate kernel scheduling interference. Delivered production system processing 100+ GB/day of scientific data with 99.9% uptime for Stanford Research Systems equipment.',
     image: '/assets/projects/lab/cover.png',
     hero: '/assets/projects/lab/hero.png',
-    repo: 'https://github.com/sudoNeo/lockinReader',
+    repo: 'https://pypi.org/project/barsukov/',
      sections: [
       { heading: 'Performance Scaling', body: 'Architected multi-process UDP streaming pipeline replacing single-threaded 1 kHz data logger, achieving 1.25 MHz sustained acquisition rate (1000x improvement) through zero-copy packet processing, lock-free ring buffers, and process-per-instrument isolation supporting concurrent Stanford Research Systems devices.' },
       { heading: 'Network Optimization', body: 'Implemented adaptive auto-throttling algorithm monitoring network buffer occupancy and CPU utilization in real-time, dynamically adjusting streaming rates to maintain <0.1% packet loss (reduced from 15%) while sustaining 160 Mbps throughput by tuning socket buffer sizes and implementing custom packet batching.' },
@@ -105,5 +119,39 @@ flowchart TB
       { heading: 'Production Deployment', body: 'Delivered system processing 100+ GB/day of lock-in amplifier data with 99.9% uptime over 6 months, enabling researchers to increase experiment throughput by 10x while maintaining measurement precision, with deployment automated via systemd service management and real-time performance dashboards.' },
     ],
   }
+];
+
+
+export const smallProjects: SmallProject[] = [
+  {
+    slug: 'network-simulator',
+    title: 'Network Services and Transport Protocols in Mininet',
+    description: 'Built a Mininet-based networking suite covering routed topologies with NAT, custom DHCP leasing, bind9 DNS zones, and C/Python socket apps. Implemented RDT 3.0 reliability over UDP and analyzed TCP congestion behavior under controlled loss using iperf3, tc netem, and Wireshark.',
+    image: networkImg,
+    repo: 'https://github.com/sudoNeo/network-simulator',
+  },
+  {
+    slug: 'vlsi-design',
+    title: 'Full Custom and RTL VLSI Design Flow Using Synopsys Toolchain',
+    description: 'Designed CMOS blocks end-to-end across schematic, simulation, layout, and verification in a 90nm process. Built and verified inverter, NAND, ring oscillator, 28T full adder, and a hierarchical 4-bit ripple-carry adder with DRC/LVS, parasitic extraction, and post-layout simulation. Extended the flow to RTL by simulating synthesizable Verilog designs and following synthesis and place-and-route concepts through the Synopsys toolchain.',
+    image: vlsiImg,
+    repo: 'https://github.com/sudoNeo/vlsi-design',
+  },
+  {
+    slug: 'pyqt-dashboard',
+    title: 'PyQt Heatmap Viewer',
+    description: 'Built a PyQt + pyqtgraph heatmap viewer for large 2D datasets with physical-coordinate mapping, custom palette response, and real-time brightness/contrast controls plus synced colorbar and stats.',
+    image: pyqtImg,
+    repo: 'https://pypi.org/project/barsukov/',
+  },
+  {
+    slug: 'solar-tracker',
+    title: 'Solar Rotation Tracker (Sunspot Analysis)',
+    description: 'Tracked sunspot positions over time from image coordinates and estimated solar rotation using coordinate transforms and visualization.',
+    image: solarImg,
+    repo: 'https://github.com/sudoNeo/solar-tracker',
+  },
+  
+  
 ];
 

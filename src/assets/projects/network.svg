@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 225" fill="none">
+  <rect width="400" height="225" fill="#1e293b"/>
+  <rect x="50" y="80" width="60" height="60" rx="8" stroke="#38bdf8" stroke-width="2" fill="none"/>
+  <rect x="170" y="80" width="60" height="60" rx="8" stroke="#38bdf8" stroke-width="2" fill="none"/>
+  <rect x="290" y="80" width="60" height="60" rx="8" stroke="#38bdf8" stroke-width="2" fill="none"/>
+  <line x1="110" y1="110" x2="170" y2="110" stroke="#38bdf8" stroke-width="2" stroke-dasharray="6 4"/>
+  <line x1="230" y1="110" x2="290" y2="110" stroke="#38bdf8" stroke-width="2" stroke-dasharray="6 4"/>
+  <circle cx="140" cy="110" r="4" fill="#38bdf8"/>
+  <circle cx="260" cy="110" r="4" fill="#38bdf8"/>
+  <text x="80" y="115" fill="#94a3b8" font-family="monospace" font-size="12">TX</text>
+  <text x="195" y="115" fill="#94a3b8" font-family="monospace" font-size="12">RX</text>
+  <text x="315" y="115" fill="#94a3b8" font-family="monospace" font-size="12">TX</text>
+  <text x="200" y="180" fill="#64748b" font-family="sans-serif" font-size="14" text-anchor="middle">RDT 3.0 / Go-Back-N</text>
+</svg>
+

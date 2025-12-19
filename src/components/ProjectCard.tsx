@@ -1,4 +1,5 @@
 import { Link } from 'react-router-dom';
+import LazyImage from './LazyImage';
 
 export type ProjectCardProps = {
   slug: string;
@@ -11,8 +12,10 @@ export type ProjectCardProps = {
 export default function ProjectCard({ slug, title, description, image, repo }: ProjectCardProps) {
   return (
     <article className="group relative overflow-hidden rounded-3xl border border-slate-200 bg-white shadow transition-all duration-300 ease-out hover:shadow-lg dark:border-slate-800 dark:bg-slate-900">
-      <div className="aspect-video overflow-hidden bg-slate-100 dark:bg-slate-800">
-        <img src={image} alt={title} className="h-full w-full origin-center scale-100 object-cover transition-all duration-300 ease-out group-hover:scale-105" />
+      <div className="overflow-hidden">
+        <div className="transition-transform duration-300 ease-out group-hover:scale-105">
+          <LazyImage src={image} alt={title} aspectRatio="video" />
+        </div>
       </div>
       <div className="p-4 transition-all duration-300 ease-out">
         <h2 className="mb-1 text-xl font-semibold transition-all duration-300 ease-out group-hover:tracking-tight">

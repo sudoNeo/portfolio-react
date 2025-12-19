@@ -1,7 +1,8 @@
 import Header from '../components/Header';
 import Sidebar from '../components/Sidebar';
 import ProjectCard from '../components/ProjectCard';
-import { projects } from '../data/projects';
+import SmallProjectCard from '../components/SmallProjectCard';
+import { projects, smallProjects } from '../data/projects';
 
 export default function App() {
   return (
@@ -19,6 +20,15 @@ export default function App() {
               <ProjectCard key={p.slug} slug={p.slug} title={p.title} description={p.description} image={p.image} repo={p.repo} />
             ))}
           </div>
+
+          <section id="small-projects" className="mt-9">
+            <h2 className="mb-4 text-2xl font-semibold">More Projects</h2>
+            <div className="grid grid-cols-1 gap-4">
+              {smallProjects.map(p => (
+                <SmallProjectCard key={p.slug} slug={p.slug} title={p.title} description={p.description} image={p.image} repo={p.repo} />
+              ))}
+            </div>
+          </section>
 
           <section id="about" className="mt-9">
             <h2 className="text-2xl font-semibold">About</h2>
