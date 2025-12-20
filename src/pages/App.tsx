@@ -32,7 +32,7 @@ export default function App() {
 
           <section id="about" className="mt-9">
             <h2 className="text-2xl font-semibold">About</h2>
-            <p className="text-slate-500 dark:text-slate-400">Computer Engineer with hands-on experience in real-time embedded systems development, data acquisition, and sensor integration. Proven track record of optimizing system performance and building robust software solutions for safety-critical aerospace applications.
+            <p className="text-slate-500 dark:text-slate-400">Computer and Electrical Engineering student focused on performance, verification, and integration. I build practical systems ranging from embedded control and data acquisition to digital design, with experience taking projects from requirements to tested deployments.
             </p>
           </section>
 

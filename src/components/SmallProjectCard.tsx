@@ -23,12 +23,6 @@ export default function SmallProjectCard({ slug, title, description, image, repo
           {description}
         </p>
         <div className="mt-2 flex gap-2">
-          <Link
-            className="inline-flex items-center gap-2 rounded-lg border border-slate-200 bg-slate-900 px-3 py-1.5 text-xs font-semibold text-white transition-all duration-300 ease-out hover:-translate-y-0.5 hover:brightness-110 dark:border-slate-700 dark:bg-slate-100 dark:text-slate-900"
-            to={`/projects/${slug}`}
-          >
-            Learn more
-          </Link>
           {repo && (
             <a
               className="inline-flex items-center gap-2 rounded-lg border border-slate-200 bg-white px-3 py-1.5 text-xs transition-all duration-300 ease-out hover:-translate-y-0.5 hover:bg-slate-50 dark:border-slate-700 dark:bg-slate-900 dark:hover:bg-slate-800"

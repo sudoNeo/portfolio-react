@@ -128,7 +128,7 @@ export const smallProjects: SmallProject[] = [
     title: 'Network Services and Transport Protocols in Mininet',
     description: 'Built a Mininet-based networking suite covering routed topologies with NAT, custom DHCP leasing, bind9 DNS zones, and C/Python socket apps. Implemented RDT 3.0 reliability over UDP and analyzed TCP congestion behavior under controlled loss using iperf3, tc netem, and Wireshark.',
     image: networkImg,
-    repo: 'https://github.com/sudoNeo/network-simulator',
+    repo: 'https://github.com/sudoNeo/netowrk-sim',
   },
   {
     slug: 'vlsi-design',
@@ -149,7 +149,7 @@ export const smallProjects: SmallProject[] = [
     title: 'Solar Rotation Tracker (Sunspot Analysis)',
     description: 'Tracked sunspot positions over time from image coordinates and estimated solar rotation using coordinate transforms and visualization.',
     image: solarImg,
-    repo: 'https://github.com/sudoNeo/solar-tracker',
+    repo: 'https://github.com/sudoNeo/RCC/research/solar-tracker',
   },
   
   
