@@ -2,12 +2,14 @@ import Header from '../components/Header';
 import Sidebar from '../components/Sidebar';
 import ProjectCard from '../components/ProjectCard';
 import SmallProjectCard from '../components/SmallProjectCard';
+import { Analytics } from '@vercel/analytics/react';
 import { projects, smallProjects } from '../data/projects';
 
 export default function App() {
   return (
     <div>
       <Header />
+      <Analytics />
   <main className="mx-auto grid max-w-6xl grid-cols-1 gap-7 px-5 py-7 lg:grid-cols-[280px_1fr]">
         <Sidebar />
         <section className="content">
